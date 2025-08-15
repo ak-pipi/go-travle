@@ -1,0 +1,110 @@
+2025/08/10 13:04:01 🔧 DeepSeek配置加载成功:
+2025/08/10 13:04:01 📍 模型: deepseek-reasoner
+2025/08/10 13:04:01 📍 Base URL: https://api.deepseek.com
+2025/08/10 13:04:01 📍 Temperature: 0.70
+2025/08/10 13:04:01 📍 Max Tokens: 10000
+2025/08/10 13:04:01 📍 Timeout: 3m0s
+2025/08/10 13:04:01 📍 API密钥: sk-30c6833...
+2025/08/10 13:04:01 🏭 创建AI服务 - 类型: langchain, 提供商: deepseek
+2025/08/10 13:04:01 🔧 创建Langchain AI服务 - 提供商: deepseek, 模型: deepseek-chat
+2025/08/10 13:04:01 🚀 创建DeepSeek LLM - 模型: deepseek-reasoner
+2025/08/10 13:04:01 📍 Base URL: https://api.deepseek.com
+2025/08/10 13:04:01 📍 Temperature: 0.70
+2025/08/10 13:04:01 ✅ DeepSeek LLM配置完成
+2025/08/10 13:04:01 ✅ Langchain AI服务创建成功
+2025/08/10 13:04:01 ✅ DeepSeek服务创建成功: deepseek-chat
+2025/08/10 13:04:01 🔧 从配置文件加载API密钥
+2025/08/10 13:04:01 🔧 从配置文件加载模型: gemini-2.5-flash
+2025/08/10 13:04:01 🔧 使用Google官方genai库创建Gemini客户端
+2025/08/10 13:04:01 📍 模型: gemini-2.5-flash
+2025/08/10 13:04:01 📍 API密钥: AIzaSyA6go...
+2025/08/10 13:04:01 ✅ Gemini客户端创建成功
+2025/08/10 13:04:01 🌐 HTTP客户端超时设置: 5分钟
+2025/08/10 13:04:01 🔧 从配置文件加载API密钥
+2025/08/10 13:04:01 🔧 从配置文件加载模型: gemini-2.5-flash
+2025/08/10 13:04:01 🔧 使用Google官方genai库创建Gemini客户端
+2025/08/10 13:04:01 📍 模型: gemini-2.5-flash
+2025/08/10 13:04:01 📍 API密钥: AIzaSyA6go...
+2025/08/10 13:04:01 ✅ Gemini客户端创建成功
+2025/08/10 13:04:01 🌐 HTTP客户端超时设置: 5分钟
+2025/08/10 13:04:01 🔧 从配置文件加载API密钥
+2025/08/10 13:04:01 🔧 从配置文件加载模型: gemini-2.5-flash
+2025/08/10 13:04:01 🔧 使用Google官方genai库创建Gemini客户端
+2025/08/10 13:04:01 📍 模型: gemini-2.5-flash
+2025/08/10 13:04:01 📍 API密钥: AIzaSyA6go...
+2025/08/10 13:04:01 ✅ Gemini客户端创建成功
+2025/08/10 13:04:01 🌐 HTTP客户端超时设置: 5分钟
+2025/08/10 13:04:01 [info] replacing callback `gorm:update_time_stamp` from /Volumes/ryanHD/workspace/demo/go-gin-example-master/models/models.go:45
+2025/08/10 13:04:01 [info] replacing callback `gorm:update_time_stamp` from /Volumes/ryanHD/workspace/demo/go-gin-example-master/models/models.go:46
+2025/08/10 13:04:01 [info] replacing callback `gorm:delete` from /Volumes/ryanHD/workspace/demo/go-gin-example-master/models/models.go:47
+2025/08/10 13:04:01 🔧 开始初始化数据库表...
+2025/08/10 13:04:01 ✅ 足球比赛表初始化成功
+2025/08/10 13:04:01 ✅ 旅行会话表初始化成功
+2025/08/10 13:04:01 ✅ 旅行问题模板表初始化成功
+2025/08/10 13:04:01 ✅ 旅行计划缓存表初始化成功
+2025/08/10 13:04:01 ✅ 旅行研究表初始化成功
+2025/08/10 13:04:01 ✅ 旅行报告表初始化成功
+2025/08/10 13:04:01 ✅ 深度旅行计划表初始化成功
+2025/08/10 13:04:01 ✅ 深度旅行交互表初始化成功
+2025/08/10 13:04:01 ✅ 数据库表初始化完成
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /export/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (3 handlers)
+[GIN-debug] HEAD   /export/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (3 handlers)
+[GIN-debug] GET    /upload/images/*filepath  --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (3 handlers)
+[GIN-debug] HEAD   /upload/images/*filepath  --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (3 handlers)
+[GIN-debug] GET    /qrcode/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (3 handlers)
+[GIN-debug] HEAD   /qrcode/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (3 handlers)
+[GIN-debug] POST   /auth                     --> go-gin-example/routers/api.GetAuth (3 handlers)
+[GIN-debug] GET    /swagger/*any             --> github.com/swaggo/gin-swagger.CustomWrapHandler.func1 (3 handlers)
+[GIN-debug] POST   /upload                   --> go-gin-example/routers/api.UploadImage (3 handlers)
+[GIN-debug] POST   /api/v1/match-prediction  --> go-gin-example/routers/api/v1.PredictMatch (3 handlers)
+[GIN-debug] GET    /api/v1/football-matches  --> go-gin-example/routers/api/v1.GetFootballMatches (3 handlers)
+[GIN-debug] GET    /api/v1/football-matches/upcoming --> go-gin-example/routers/api/v1.GetUpcomingMatches (3 handlers)
+[GIN-debug] GET    /api/v1/football-matches/detail/:id --> go-gin-example/routers/api/v1.GetFootballMatchByID (3 handlers)
+[GIN-debug] GET    /api/v1/football-matches/betting --> go-gin-example/routers/api/v1.GetBettingMatches (3 handlers)
+[GIN-debug] POST   /api/v1/travel/init-requirements --> go-gin-example/routers/api/v1.InitTravelRequirements (3 handlers)
+[GIN-debug] POST   /api/v1/travel/summarize-requirements --> go-gin-example/routers/api/v1.SummarizeTravelRequirements (3 handlers)
+[GIN-debug] POST   /api/v1/travel/start-planning --> go-gin-example/routers/api/v1.StartTravelPlanning (3 handlers)
+[GIN-debug] POST   /api/v1/research/start    --> go-gin-example/routers/api/v1.StartTravelResearch (3 handlers)
+[GIN-debug] GET    /api/v1/research/task/:task_id/progress --> go-gin-example/routers/api/v1.GetResearchProgress (3 handlers)
+[GIN-debug] GET    /api/v1/research/task/:task_id/result --> go-gin-example/routers/api/v1.GetResearchResult (3 handlers)
+[GIN-debug] POST   /api/v1/research/generate-report --> go-gin-example/routers/api/v1.GenerateTravelReport (3 handlers)
+[GIN-debug] GET    /api/v1/research/report/:report_id --> go-gin-example/routers/api/v1.GetTravelReport (3 handlers)
+[GIN-debug] GET    /api/v1/research/session/:session_id/status --> go-gin-example/routers/api/v1.GetSessionResearchStatus (3 handlers)
+[GIN-debug] POST   /api/v1/demo/create-session --> go-gin-example/routers/api/v1.CreateDemoTravelSession (3 handlers)
+[GIN-debug] POST   /api/v1/demo/deep-travel-workflow --> go-gin-example/routers/api/v1.DemoDeepTravelWorkflow (3 handlers)
+[GIN-debug] POST   /api/v1/demo/requirements-summary --> go-gin-example/routers/api/v1.DemoRequirementsSummary (3 handlers)
+[GIN-debug] GET    /api/v1/demo/research-summary --> go-gin-example/routers/api/v1.DemoResearchSummary (3 handlers)
+[GIN-debug] GET    /api/v1/demo/research-progress --> go-gin-example/routers/api/v1.DemoResearchProgress (3 handlers)
+[GIN-debug] GET    /api/v1/templates         --> go-gin-example/routers/api/v1.GetAvailableTemplates (3 handlers)
+[GIN-debug] GET    /api/v1/templates/category/:category --> go-gin-example/routers/api/v1.GetTemplatesByCategory (3 handlers)
+[GIN-debug] POST   /api/v1/templates/select  --> go-gin-example/routers/api/v1.DemoTemplateSelection (3 handlers)
+[GIN-debug] POST   /api/v1/templates/json-report --> go-gin-example/routers/api/v1.DemoJSONReport (3 handlers)
+[GIN-debug] POST   /api/v1/deep-travel/init  --> go-gin-example/routers/api/v1.InitDeepTravelPlan (3 handlers)
+[GIN-debug] POST   /api/v1/deep-travel/interact --> go-gin-example/routers/api/v1.ProcessDeepTravelInteraction (3 handlers)
+[GIN-debug] POST   /api/v1/deep-travel/research --> go-gin-example/routers/api/v1.StartDeepTravelResearch (3 handlers)
+[GIN-debug] POST   /api/v1/deep-travel/report --> go-gin-example/routers/api/v1.GenerateDeepTravelReport (3 handlers)
+[GIN-debug] GET    /api/v1/deep-travel/reports/:report_id --> go-gin-example/routers/api/v1.GetDeepTravelReport (3 handlers)
+[GIN-debug] GET    /api/v1/deep-travel/plan/:plan_id/status --> go-gin-example/routers/api/v1.GetDeepTravelPlanStatus (3 handlers)
+[GIN-debug] GET    /api/v1/deep-travel/plan/:plan_id/reports --> go-gin-example/routers/api/v1.GetDeepTravelReports (3 handlers)
+[GIN-debug] GET    /api/v1/deep-travel/plan/:plan_id/thinking --> go-gin-example/routers/api/v1.GetResearchThinkingProcess (3 handlers)
+[GIN-debug] GET    /api/v1/deep-travel/plan/:plan_id --> go-gin-example/routers/api/v1.GetDeepTravelPlan (3 handlers)
+[GIN-debug] POST   /api/v1/tavily-research   --> go-gin-example/routers/api/v1.TavilyResearchHandler (3 handlers)
+[GIN-debug] GET    /api/v2/test              --> go-gin-example/routers/api/v2.TestHandler (3 handlers)
+[GIN-debug] POST   /api/v2/tavily-research   --> go-gin-example/routers/api/v2.TavilyResearchHandler (3 handlers)
+[GIN-debug] GET    /api/v1/tags              --> go-gin-example/routers/api/v1.GetTags (4 handlers)
+[GIN-debug] POST   /api/v1/tags              --> go-gin-example/routers/api/v1.AddTag (4 handlers)
+[GIN-debug] PUT    /api/v1/tags/:id          --> go-gin-example/routers/api/v1.EditTag (4 handlers)
+[GIN-debug] DELETE /api/v1/tags/:id          --> go-gin-example/routers/api/v1.DeleteTag (4 handlers)
+[GIN-debug] POST   /tags/export              --> go-gin-example/routers/api/v1.ExportTag (3 handlers)
+[GIN-debug] POST   /tags/import              --> go-gin-example/routers/api/v1.ImportTag (3 handlers)
+[GIN-debug] GET    /api/v1/articles          --> go-gin-example/routers/api/v1.GetArticles (4 handlers)
+[GIN-debug] GET    /api/v1/articles/:id      --> go-gin-example/routers/api/v1.GetArticle (4 handlers)
+[GIN-debug] POST   /api/v1/articles          --> go-gin-example/routers/api/v1.AddArticle (4 handlers)
+[GIN-debug] PUT    /api/v1/articles/:id      --> go-gin-example/routers/api/v1.EditArticle (4 handlers)
+[GIN-debug] DELETE /api/v1/articles/:id      --> go-gin-example/routers/api/v1.DeleteArticle (4 handlers)
+[GIN-debug] POST   /api/v1/articles/poster/generate --> go-gin-example/routers/api/v1.GenerateArticlePoster (4 handlers)
+2025/08/10 13:04:01 [info] start http server listening :8000
